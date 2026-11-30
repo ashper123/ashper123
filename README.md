@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="file_00000000ebac8211a4eb26aea7c85c6a.png" width="100%" alt="Agent Ash Cybersecurity Banner">
+</div>
 👋 Hey, I'm Ashper!
 
 🕵️ Agent MA reporting for duty!
